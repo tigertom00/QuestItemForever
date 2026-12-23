@@ -15,13 +15,12 @@ Adds a "Quest Item" section to item tooltips showing which quests an item belong
 
 ## Installation
 
-Drop the `QuestItemForever` folder into:
+- **With [WowUp](https://wowup.io):** choose **Get Addons**, then **Install from URL**, and paste `https://github.com/tigertom00/QuestItemForever`. WowUp then keeps it up to date.
+- **By hand:** download the zip of the [latest release](https://github.com/tigertom00/QuestItemForever/releases/latest) and unpack it in `World of Warcraft/_forever_/Interface/AddOns/`.
 
-```
-World of Warcraft/_forever_/Interface/AddOns/
-```
+Install [QuestieDB](https://github.com/Questie/QuestieDB) as well.
 
-Then `/reload` or relaunch the client.
+Restart the game if it's running, as it only finds new addons when it starts.
 
 ## License
 
